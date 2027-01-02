@@ -1,0 +1,7 @@
+{
+  "appId": "tw.guanxing.magicapp",
+  "appName": "備忘錄",
+  "webDir": "www",
+  "ios": { "contentInset": "never", "limitsNavigationsToAppBoundDomains": false },
+  "plugins": { "StatusBar": { "style": "LIGHT", "backgroundColor": "#00000000" } }
+}
